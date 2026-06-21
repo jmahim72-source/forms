@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="image">
+        <!-- <img style="height: 100vh;" src="./image.png" > -->
+        
+          <img src="./pokemon-icon.webp" class="logo">
+         </div>
+    </div>
+
+    <div class="content">
+      <div class="quote">
+        <p>"You see, sometimes friends have to go away, but a part of them stays behind with you."</p>
+        <p style="text-align: end; font-weight: 1000;">~Ash</p>
+      </div>
+      <form>
+        <h1>let's catch'em all</h1>
+        <div class="name">
+            <label for="first-name">First Name</label>
+        <input typr="text" id="first-name" name="first-name" required />
+
+        <label for="last-name">Last Name</label>
+        <input type="text" id="last-name" name="last-name" required />
+        </div>
+        
+
+        <div class="contacts">
+            <label for="postal-code">postal-code</label>
+        <select id="postal-code" name="postal-code">
+          <option>US-01</option>
+          <option selected>INDIA-91</option>
+          <option>UK-11</option>
+        </select>
+
+        <label for="mobile-no">Mobile no.</label>
+        <input
+          type="tel"
+          id="mobile-no"
+          name="mobile-no"
+          required
+          min="10"
+          max="10"
+        />
+        <label for="email">EMAIL</label>
+        <input type="email" id="email" name="email" required>
+
+        
+        </div>
+        
+
+        <div class="secret">
+            <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          required
+          min="8"
+          max="20"
+        />
+          <label for="c-password">Confirm Password</label>
+        <input type="password" id="c-password" name="c-password" required />
+
+        <label for="fav-pokemon">Fav. pokemon</label>
+        <input type="text" id="fav-pokemon" name="fav-pokemon" />
+        </div>
+      
+
+        <button>Create Account</button>
+      </form>
+      <div>
+
+      </div>
+    </div>
+  </body>
+</html>
